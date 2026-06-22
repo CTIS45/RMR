@@ -1,0 +1,11 @@
+*.code-workspace
+unit-test.py
+__pycache__/
+*.ipynb
+*result*
+*test*
+*logs
+before*
+*.log
+apikey.py
+*.ans

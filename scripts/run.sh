@@ -1,0 +1,15 @@
+CUDA_VISIBLE_DEVICES=0 python do_generate.py \
+    --api vllm \
+    --lang py \
+    --gene_result 'gene_result' \
+    --dataset_name humaneval \
+    --model_ckpt "microsoft/Phi-3-mini-4k-instruct" \
+    --result_iteration 1 \
+    --seed 0 \
+    --mcts_num_last_votes 32 \
+    --num_rollouts 8 \
+    --tensor_parallel_size 1 \
+    --use_complexity_reward \
+    --alpha 0.23 \
+    --k 7 \
+    --use_action_reward false \
